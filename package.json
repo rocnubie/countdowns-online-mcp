@@ -1,0 +1,24 @@
+{
+  "name": "msa-countdowns-online-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server for Countdowns Online — canonical website knowledge for AI clients.",
+  "homepage": "https://countdowns.online",
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "claude",
+    "cursor",
+    "windsurf",
+    "countdowns-online",
+    "countdown"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
