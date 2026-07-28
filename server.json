@@ -1,17 +1,17 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.Rocniubi/countdowns-online-mcp",
+  "name": "io.github.rocnubie/countdowns-online-mcp",
   "title": "Countdowns Online MCP",
   "description": "Live countdown timers for game launches, movie releases, sports and holidays.",
   "version": "0.1.0",
   "websiteUrl": "https://countdowns.online",
   "repository": {
-    "url": "https://github.com/Rocniubi/countdowns-online-mcp",
+    "url": "https://github.com/rocnubie/countdowns-online-mcp",
     "source": "github"
   },
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/Rocniubi/countdowns-online-mcp/main/assets/hero.png",
+      "src": "https://raw.githubusercontent.com/rocnubie/countdowns-online-mcp/main/assets/hero.png",
       "mimeType": "image/png"
     }
   ]

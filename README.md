@@ -2,7 +2,7 @@
 
 > Countdown Timers - How Many Days Until | Countdowns Online
 
-[![MCP Badge](https://lobehub.com/badge/mcp/rocniubi-countdowns-online-mcp)](https://lobehub.com/mcp/rocniubi-countdowns-online-mcp)
+[![MCP Badge](https://lobehub.com/badge/mcp/rocnubie-countdowns-online-mcp)](https://lobehub.com/mcp/rocnubie-countdowns-online-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Zero Config](https://img.shields.io/badge/setup-zero--config-7c3aed)](#installation)
 [![Stdio Transport](https://img.shields.io/badge/transport-stdio-6e6e6e)](https://modelcontextprotocol.io/specification)
@@ -73,7 +73,7 @@ npx -y @smithery/cli install countdowns-online-mcp --client claude
 ### Install from source
 
 ```bash
-git clone https://github.com/Rocniubi/countdowns-online-mcp.git
+git clone https://github.com/rocnubie/countdowns-online-mcp.git
 cd countdowns-online-mcp
 pnpm install
 ```
